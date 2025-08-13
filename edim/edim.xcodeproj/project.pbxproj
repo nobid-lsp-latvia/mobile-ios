@@ -1,0 +1,1235 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B800CF8A2DE44B9200FE10D0 /* EudiWalletKit in Frameworks */ = {isa = PBXBuildFile; productRef = B800CF892DE44B9200FE10D0 /* EudiWalletKit */; };
+		B82249D62CEF2F2C0065C598 /* AuthWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B82249D52CEF2F2C0065C598 /* AuthWrapperPackage */; };
+		B82249D92CEF301A0065C598 /* UIWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B82249D82CEF301A0065C598 /* UIWrapperPackage */; };
+		B82249DC2CEF38C80065C598 /* NetworkWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B82249DB2CEF38C80065C598 /* NetworkWrapperPackage */; };
+		B8225FCC2CEF43000065C598 /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = B8225FCB2CEF43000065C598 /* Moya */; };
+		B82413802D9ED70700428DF6 /* SigningLVRTCFileExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B82413762D9ED70700428DF6 /* SigningLVRTCFileExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B82A69642D8AFE1400D498E9 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = B82A69632D8AFE1400D498E9 /* ZIPFoundation */; };
+		B82A69662D8AFE1A00D498E9 /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = B82A69652D8AFE1A00D498E9 /* ZIPFoundation */; };
+		B8464F302DE7354D009CE76F /* EudiWalletKit in Frameworks */ = {isa = PBXBuildFile; productRef = B8464F2F2DE7354D009CE76F /* EudiWalletKit */; };
+		B846AC232DF70DF0009CE76F /* SiopOpenID4VP in Frameworks */ = {isa = PBXBuildFile; productRef = B846AC222DF70DF0009CE76F /* SiopOpenID4VP */; };
+		B84979912CE7883B00ABCF00 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = B84979902CE7883B00ABCF00 /* SnapKit */; };
+		B86016F22CF722FD008E815F /* QRCodeScannerPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B86016F12CF722FD008E815F /* QRCodeScannerPackage */; };
+		B88722D52DE44C5D00C946D5 /* SiopOpenID4VP in Frameworks */ = {isa = PBXBuildFile; productRef = B88722D42DE44C5D00C946D5 /* SiopOpenID4VP */; };
+		B88A57972D8C233300237D73 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = B88A57962D8C233300237D73 /* SwiftyJSON */; };
+		B88A57992D8C235300237D73 /* SwiftyJSON in Frameworks */ = {isa = PBXBuildFile; productRef = B88A57982D8C235300237D73 /* SwiftyJSON */; };
+		B892587D2CF8A729002A0D65 /* DeviceInformationPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B892587C2CF8A729002A0D65 /* DeviceInformationPackage */; };
+		B89321EB2D9C36B200F9016B /* SigningFileExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B89321E12D9C36B200F9016B /* SigningFileExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B8DA6D972D6F47FF00759BF6 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B8DA6D962D6F47FF00759BF6 /* RealmSwift */; };
+		B8DA6D982D6F47FF00759BF6 /* RealmSwift in Embed Frameworks */ = {isa = PBXBuildFile; productRef = B8DA6D962D6F47FF00759BF6 /* RealmSwift */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		B8DAD9C82D67321800759BF6 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B8DAD9C72D67321800759BF6 /* RealmSwift */; };
+		B8DAD9C92D67321800759BF6 /* RealmSwift in Embed Frameworks */ = {isa = PBXBuildFile; productRef = B8DAD9C72D67321800759BF6 /* RealmSwift */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		B8E690E62CFF1666003F0F07 /* KeychainWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E690E52CFF1666003F0F07 /* KeychainWrapperPackage */; };
+		B8E782E82D5E0E8100DFB141 /* UtilitiesPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782E52D5E0E8100DFB141 /* UtilitiesPackage */; };
+		B8E782E92D5E0E8100DFB141 /* KeychainWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782E22D5E0E8100DFB141 /* KeychainWrapperPackage */; };
+		B8E782EA2D5E0E8100DFB141 /* QRCodeScannerPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782E02D5E0E8100DFB141 /* QRCodeScannerPackage */; };
+		B8E782EB2D5E0E8100DFB141 /* EudiWalletKit in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782D72D5E0E8100DFB141 /* EudiWalletKit */; };
+		B8E782EC2D5E0E8100DFB141 /* KeychainWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782E32D5E0E8100DFB141 /* KeychainWrapperPackage */; };
+		B8E782ED2D5E0E8100DFB141 /* UIWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782DC2D5E0E8100DFB141 /* UIWrapperPackage */; };
+		B8E782EE2D5E0E8100DFB141 /* UtilitiesPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782E42D5E0E8100DFB141 /* UtilitiesPackage */; };
+		B8E782EF2D5E0E8100DFB141 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782D92D5E0E8100DFB141 /* SnapKit */; };
+		B8E782F02D5E0E8100DFB141 /* DeviceInformationPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782E12D5E0E8100DFB141 /* DeviceInformationPackage */; };
+		B8E782F12D5E0E8100DFB141 /* NetworkWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782DD2D5E0E8100DFB141 /* NetworkWrapperPackage */; };
+		B8E782F22D5E0E8100DFB141 /* Moya in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782DE2D5E0E8100DFB141 /* Moya */; };
+		B8E782F32D5E0E8100DFB141 /* AuthWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8E782DB2D5E0E8100DFB141 /* AuthWrapperPackage */; };
+		B8FD8E922D01B7B90086A7AA /* KeychainWrapperPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8FD8E912D01B7B90086A7AA /* KeychainWrapperPackage */; };
+		B8FD8E952D01ED4A0086A7AA /* UtilitiesPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8FD8E942D01ED4A0086A7AA /* UtilitiesPackage */; };
+		B8FD9D772D01EEED0086A7AA /* UtilitiesPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B8FD9D762D01EEED0086A7AA /* UtilitiesPackage */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B824137E2D9ED70700428DF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B85B19FB2CD4E33400C57B17 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B82413752D9ED70700428DF6;
+			remoteInfo = SigningLVRTCFileExtension;
+		};
+		B89321E92D9C36B200F9016B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B85B19FB2CD4E33400C57B17 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B89321E02D9C36B200F9016B;
+			remoteInfo = SigningFileExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B82413852D9ED70700428DF6 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B82413802D9ED70700428DF6 /* SigningLVRTCFileExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B89321F02D9C36B200F9016B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B89321EB2D9C36B200F9016B /* SigningFileExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8DAD9B72D671B5500759BF6 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				B8DA6D982D6F47FF00759BF6 /* RealmSwift in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8F3F0812D671A4100C295DA /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				B8DAD9C92D67321800759BF6 /* RealmSwift in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B82413762D9ED70700428DF6 /* SigningLVRTCFileExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SigningLVRTCFileExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B85B1A032CD4E33400C57B17 /* edim.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = edim.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B89321E12D9C36B200F9016B /* SigningFileExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = SigningFileExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8E782F82D5E0E8100DFB141 /* edim-test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "edim-test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B82413842D9ED70700428DF6 /* Exceptions for "SigningLVRTCFileExtension" folder in "SigningLVRTCFileExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B82413752D9ED70700428DF6 /* SigningLVRTCFileExtension */;
+		};
+		B85B1A152CD4E33500C57B17 /* Exceptions for "edim" folder in "edim" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B85B1A022CD4E33400C57B17 /* edim */;
+		};
+		B88FFEA32D5E426B001840AC /* Exceptions for "edim" folder in "edim-test" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B8E782D62D5E0E8100DFB141 /* edim-test */;
+		};
+		B89321EF2D9C36B200F9016B /* Exceptions for "SigningFileExtension" folder in "SigningFileExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B89321E02D9C36B200F9016B /* SigningFileExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B82413772D9ED70700428DF6 /* SigningLVRTCFileExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B82413842D9ED70700428DF6 /* Exceptions for "SigningLVRTCFileExtension" folder in "SigningLVRTCFileExtension" target */,
+			);
+			path = SigningLVRTCFileExtension;
+			sourceTree = "<group>";
+		};
+		B85B1A052CD4E33400C57B17 /* edim */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B85B1A152CD4E33500C57B17 /* Exceptions for "edim" folder in "edim" target */,
+				B88FFEA32D5E426B001840AC /* Exceptions for "edim" folder in "edim-test" target */,
+			);
+			path = edim;
+			sourceTree = "<group>";
+		};
+		B8675A6C2D40FD8F0031B4E9 /* dist */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = dist;
+			sourceTree = "<group>";
+		};
+		B89321E22D9C36B200F9016B /* SigningFileExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B89321EF2D9C36B200F9016B /* Exceptions for "SigningFileExtension" folder in "SigningFileExtension" target */,
+			);
+			path = SigningFileExtension;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B82413732D9ED70700428DF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B85B1A002CD4E33400C57B17 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8FD9D772D01EEED0086A7AA /* UtilitiesPackage in Frameworks */,
+				B88722D52DE44C5D00C946D5 /* SiopOpenID4VP in Frameworks */,
+				B8E690E62CFF1666003F0F07 /* KeychainWrapperPackage in Frameworks */,
+				B86016F22CF722FD008E815F /* QRCodeScannerPackage in Frameworks */,
+				B88A57972D8C233300237D73 /* SwiftyJSON in Frameworks */,
+				B8DAD9C82D67321800759BF6 /* RealmSwift in Frameworks */,
+				B800CF8A2DE44B9200FE10D0 /* EudiWalletKit in Frameworks */,
+				B8FD8E922D01B7B90086A7AA /* KeychainWrapperPackage in Frameworks */,
+				B82249D92CEF301A0065C598 /* UIWrapperPackage in Frameworks */,
+				B8FD8E952D01ED4A0086A7AA /* UtilitiesPackage in Frameworks */,
+				B84979912CE7883B00ABCF00 /* SnapKit in Frameworks */,
+				B892587D2CF8A729002A0D65 /* DeviceInformationPackage in Frameworks */,
+				B8464F302DE7354D009CE76F /* EudiWalletKit in Frameworks */,
+				B82249DC2CEF38C80065C598 /* NetworkWrapperPackage in Frameworks */,
+				B8225FCC2CEF43000065C598 /* Moya in Frameworks */,
+				B82249D62CEF2F2C0065C598 /* AuthWrapperPackage in Frameworks */,
+				B82A69642D8AFE1400D498E9 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B89321DE2D9C36B200F9016B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8E782E72D5E0E8100DFB141 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8E782E82D5E0E8100DFB141 /* UtilitiesPackage in Frameworks */,
+				B846AC232DF70DF0009CE76F /* SiopOpenID4VP in Frameworks */,
+				B8E782E92D5E0E8100DFB141 /* KeychainWrapperPackage in Frameworks */,
+				B8E782EA2D5E0E8100DFB141 /* QRCodeScannerPackage in Frameworks */,
+				B88A57992D8C235300237D73 /* SwiftyJSON in Frameworks */,
+				B8DA6D972D6F47FF00759BF6 /* RealmSwift in Frameworks */,
+				B8E782EB2D5E0E8100DFB141 /* EudiWalletKit in Frameworks */,
+				B8E782EC2D5E0E8100DFB141 /* KeychainWrapperPackage in Frameworks */,
+				B8E782ED2D5E0E8100DFB141 /* UIWrapperPackage in Frameworks */,
+				B8E782EE2D5E0E8100DFB141 /* UtilitiesPackage in Frameworks */,
+				B8E782EF2D5E0E8100DFB141 /* SnapKit in Frameworks */,
+				B8E782F02D5E0E8100DFB141 /* DeviceInformationPackage in Frameworks */,
+				B8E782F12D5E0E8100DFB141 /* NetworkWrapperPackage in Frameworks */,
+				B8E782F22D5E0E8100DFB141 /* Moya in Frameworks */,
+				B8E782F32D5E0E8100DFB141 /* AuthWrapperPackage in Frameworks */,
+				B82A69662D8AFE1A00D498E9 /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B85B19FA2CD4E33400C57B17 = {
+			isa = PBXGroup;
+			children = (
+				B8675A6C2D40FD8F0031B4E9 /* dist */,
+				B85B1A052CD4E33400C57B17 /* edim */,
+				B89321E22D9C36B200F9016B /* SigningFileExtension */,
+				B82413772D9ED70700428DF6 /* SigningLVRTCFileExtension */,
+				B8A05A592CE2018100E30A7B /* Frameworks */,
+				B85B1A042CD4E33400C57B17 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B85B1A042CD4E33400C57B17 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B85B1A032CD4E33400C57B17 /* edim.app */,
+				B8E782F82D5E0E8100DFB141 /* edim-test.app */,
+				B89321E12D9C36B200F9016B /* SigningFileExtension.appex */,
+				B82413762D9ED70700428DF6 /* SigningLVRTCFileExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B8A05A592CE2018100E30A7B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B82413752D9ED70700428DF6 /* SigningLVRTCFileExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B82413812D9ED70700428DF6 /* Build configuration list for PBXNativeTarget "SigningLVRTCFileExtension" */;
+			buildPhases = (
+				B82413722D9ED70700428DF6 /* Sources */,
+				B82413732D9ED70700428DF6 /* Frameworks */,
+				B82413742D9ED70700428DF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B82413772D9ED70700428DF6 /* SigningLVRTCFileExtension */,
+			);
+			name = SigningLVRTCFileExtension;
+			packageProductDependencies = (
+			);
+			productName = SigningLVRTCFileExtension;
+			productReference = B82413762D9ED70700428DF6 /* SigningLVRTCFileExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B85B1A022CD4E33400C57B17 /* edim */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B85B1A162CD4E33500C57B17 /* Build configuration list for PBXNativeTarget "edim" */;
+			buildPhases = (
+				B85B19FF2CD4E33400C57B17 /* Sources */,
+				B85B1A002CD4E33400C57B17 /* Frameworks */,
+				B85B1A012CD4E33400C57B17 /* Resources */,
+				B8F3F0812D671A4100C295DA /* Embed Frameworks */,
+				B89321F02D9C36B200F9016B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B89321EA2D9C36B200F9016B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B85B1A052CD4E33400C57B17 /* edim */,
+				B8675A6C2D40FD8F0031B4E9 /* dist */,
+			);
+			name = edim;
+			packageProductDependencies = (
+				B84979902CE7883B00ABCF00 /* SnapKit */,
+				B82249D52CEF2F2C0065C598 /* AuthWrapperPackage */,
+				B82249D82CEF301A0065C598 /* UIWrapperPackage */,
+				B82249DB2CEF38C80065C598 /* NetworkWrapperPackage */,
+				B8225FCB2CEF43000065C598 /* Moya */,
+				B86016F12CF722FD008E815F /* QRCodeScannerPackage */,
+				B892587C2CF8A729002A0D65 /* DeviceInformationPackage */,
+				B8E690E52CFF1666003F0F07 /* KeychainWrapperPackage */,
+				B8FD8E912D01B7B90086A7AA /* KeychainWrapperPackage */,
+				B8FD8E942D01ED4A0086A7AA /* UtilitiesPackage */,
+				B8FD9D762D01EEED0086A7AA /* UtilitiesPackage */,
+				B8DAD9C72D67321800759BF6 /* RealmSwift */,
+				B82A69632D8AFE1400D498E9 /* ZIPFoundation */,
+				B88A57962D8C233300237D73 /* SwiftyJSON */,
+				B800CF892DE44B9200FE10D0 /* EudiWalletKit */,
+				B88722D42DE44C5D00C946D5 /* SiopOpenID4VP */,
+				B8464F2F2DE7354D009CE76F /* EudiWalletKit */,
+			);
+			productName = edim;
+			productReference = B85B1A032CD4E33400C57B17 /* edim.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B89321E02D9C36B200F9016B /* SigningFileExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B89321EC2D9C36B200F9016B /* Build configuration list for PBXNativeTarget "SigningFileExtension" */;
+			buildPhases = (
+				B89321DD2D9C36B200F9016B /* Sources */,
+				B89321DE2D9C36B200F9016B /* Frameworks */,
+				B89321DF2D9C36B200F9016B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B89321E22D9C36B200F9016B /* SigningFileExtension */,
+			);
+			name = SigningFileExtension;
+			packageProductDependencies = (
+			);
+			productName = SigningFileExtension;
+			productReference = B89321E12D9C36B200F9016B /* SigningFileExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B8E782D62D5E0E8100DFB141 /* edim-test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8E782F52D5E0E8100DFB141 /* Build configuration list for PBXNativeTarget "edim-test" */;
+			buildPhases = (
+				B8E782E62D5E0E8100DFB141 /* Sources */,
+				B8E782E72D5E0E8100DFB141 /* Frameworks */,
+				B8E782F42D5E0E8100DFB141 /* Resources */,
+				B8DAD9B72D671B5500759BF6 /* Embed Frameworks */,
+				B82413852D9ED70700428DF6 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B824137F2D9ED70700428DF6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B85B1A052CD4E33400C57B17 /* edim */,
+				B8675A6C2D40FD8F0031B4E9 /* dist */,
+			);
+			name = "edim-test";
+			packageProductDependencies = (
+				B8E782D72D5E0E8100DFB141 /* EudiWalletKit */,
+				B8E782D92D5E0E8100DFB141 /* SnapKit */,
+				B8E782DB2D5E0E8100DFB141 /* AuthWrapperPackage */,
+				B8E782DC2D5E0E8100DFB141 /* UIWrapperPackage */,
+				B8E782DD2D5E0E8100DFB141 /* NetworkWrapperPackage */,
+				B8E782DE2D5E0E8100DFB141 /* Moya */,
+				B8E782E02D5E0E8100DFB141 /* QRCodeScannerPackage */,
+				B8E782E12D5E0E8100DFB141 /* DeviceInformationPackage */,
+				B8E782E22D5E0E8100DFB141 /* KeychainWrapperPackage */,
+				B8E782E32D5E0E8100DFB141 /* KeychainWrapperPackage */,
+				B8E782E42D5E0E8100DFB141 /* UtilitiesPackage */,
+				B8E782E52D5E0E8100DFB141 /* UtilitiesPackage */,
+				B8DA6D962D6F47FF00759BF6 /* RealmSwift */,
+				B82A69652D8AFE1A00D498E9 /* ZIPFoundation */,
+				B88A57982D8C235300237D73 /* SwiftyJSON */,
+				B846AC222DF70DF0009CE76F /* SiopOpenID4VP */,
+			);
+			productName = edim;
+			productReference = B8E782F82D5E0E8100DFB141 /* edim-test.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B85B19FB2CD4E33400C57B17 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B82413752D9ED70700428DF6 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					B85B1A022CD4E33400C57B17 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					B89321E02D9C36B200F9016B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = B85B19FE2CD4E33400C57B17 /* Build configuration list for PBXProject "edim" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B85B19FA2CD4E33400C57B17;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B849798F2CE7883B00ABCF00 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				B82249D42CEF2F2C0065C598 /* XCLocalSwiftPackageReference "../../AuthWrapperPackage" */,
+				B82249D72CEF301A0065C598 /* XCLocalSwiftPackageReference "../../UIWrapperPackage" */,
+				B82249DA2CEF38C80065C598 /* XCLocalSwiftPackageReference "../../NetworkWrapperPackage" */,
+				B8225FCA2CEF42E20065C598 /* XCRemoteSwiftPackageReference "Moya" */,
+				B86016F02CF722FD008E815F /* XCLocalSwiftPackageReference "../../QRCodeScannerPackage/QRCodeScannerPackage" */,
+				B892587B2CF8A729002A0D65 /* XCLocalSwiftPackageReference "../../DeviceInformationPackage/DeviceInformationPackage" */,
+				B8E690E42CFF1666003F0F07 /* XCLocalSwiftPackageReference "../../KeychainWrapperPackage/KeychainWrapperPackage" */,
+				B8FD8E932D01ED4A0086A7AA /* XCLocalSwiftPackageReference "../../UtilitiesPackage/UtilitiesPackage" */,
+				B8DAD9C62D6731E500759BF6 /* XCRemoteSwiftPackageReference "realm-swift" */,
+				B82A69622D8AFDEB00D498E9 /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+				B88A57952D8C233300237D73 /* XCRemoteSwiftPackageReference "SwiftyJSON" */,
+				B88722D62DE45A1C00C946D5 /* XCLocalSwiftPackageReference "../eudi-lib-ios-siop-openid4vp-swift-0.8.2" */,
+				B8464F2E2DE7354D009CE76F /* XCLocalSwiftPackageReference "../eudi-lib-ios-wallet-kit-0.10.4" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B85B1A042CD4E33400C57B17 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B85B1A022CD4E33400C57B17 /* edim */,
+				B8E782D62D5E0E8100DFB141 /* edim-test */,
+				B89321E02D9C36B200F9016B /* SigningFileExtension */,
+				B82413752D9ED70700428DF6 /* SigningLVRTCFileExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B82413742D9ED70700428DF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B85B1A012CD4E33400C57B17 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B89321DF2D9C36B200F9016B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8E782F42D5E0E8100DFB141 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B82413722D9ED70700428DF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B85B19FF2CD4E33400C57B17 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B89321DD2D9C36B200F9016B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8E782E62D5E0E8100DFB141 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B824137F2D9ED70700428DF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B82413752D9ED70700428DF6 /* SigningLVRTCFileExtension */;
+			targetProxy = B824137E2D9ED70700428DF6 /* PBXContainerItemProxy */;
+		};
+		B89321EA2D9C36B200F9016B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B89321E02D9C36B200F9016B /* SigningFileExtension */;
+			targetProxy = B89321E92D9C36B200F9016B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B82413822D9ED70700428DF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SigningLVRTCFileExtension/SigningLVRTCFileExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HYR62EKG46;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SigningLVRTCFileExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SigningLVRTCFileExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.lvrtc.edim.test.SigningLVRTCFileExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B82413832D9ED70700428DF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SigningLVRTCFileExtension/SigningLVRTCFileExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HYR62EKG46;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SigningLVRTCFileExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SigningLVRTCFileExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.lvrtc.edim.test.SigningLVRTCFileExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B85B1A172CD4E33500C57B17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = edim/edim.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = FJFSUVZ3GH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = edim/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "NOBID EUDIW";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "For transfering data";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan QR codes";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "For biometrical authentication";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/@rollup+rollup-darwin-arm64@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/rollup@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+				);
+				MARKETING_VERSION = 1.1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.zzdats.edim;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B85B1A182CD4E33500C57B17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = edim/edim.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = FJFSUVZ3GH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = edim/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "NOBID EUDIW";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "For transfering data";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan QR codes";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "For biometrical authentication";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/@rollup+rollup-darwin-arm64@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/rollup@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+				);
+				MARKETING_VERSION = 1.1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.zzdats.edim;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B85B1A192CD4E33500C57B17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B85B1A1A2CD4E33500C57B17 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B89321ED2D9C36B200F9016B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SigningFileExtension/SigningFileExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FJFSUVZ3GH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SigningFileExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SigningFileExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.zzdats.edim.SigningFileExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B89321EE2D9C36B200F9016B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SigningFileExtension/SigningFileExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FJFSUVZ3GH;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SigningFileExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = SigningFileExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.zzdats.edim.SigningFileExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B8E782F62D5E0E8100DFB141 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "edim/edim-test.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HYR62EKG46;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "edim/Edim-Prod-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "NOBID EUDIW LV";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "For transfering data";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan QR codes";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "For biometrical authentication";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/@rollup+rollup-darwin-arm64@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/rollup@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+				);
+				MARKETING_VERSION = 1.1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.lvrtc.edim.test;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B8E782F72D5E0E8100DFB141 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "edim/edim-test.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HYR62EKG46;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "edim/Edim-Prod-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "NOBID EUDIW LV";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "For transfering data";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need access to your camera to scan QR codes";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "For biometrical authentication";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/@rollup+rollup-darwin-arm64@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+					"$(PROJECT_DIR)/mobile-ui/node_modules/.pnpm/rollup@4.18.0/node_modules/@rollup/rollup-darwin-arm64",
+				);
+				MARKETING_VERSION = 1.1.9;
+				PRODUCT_BUNDLE_IDENTIFIER = lv.lvrtc.edim.test;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B82413812D9ED70700428DF6 /* Build configuration list for PBXNativeTarget "SigningLVRTCFileExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B82413822D9ED70700428DF6 /* Debug */,
+				B82413832D9ED70700428DF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B85B19FE2CD4E33400C57B17 /* Build configuration list for PBXProject "edim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B85B1A192CD4E33500C57B17 /* Debug */,
+				B85B1A1A2CD4E33500C57B17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B85B1A162CD4E33500C57B17 /* Build configuration list for PBXNativeTarget "edim" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B85B1A172CD4E33500C57B17 /* Debug */,
+				B85B1A182CD4E33500C57B17 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B89321EC2D9C36B200F9016B /* Build configuration list for PBXNativeTarget "SigningFileExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B89321ED2D9C36B200F9016B /* Debug */,
+				B89321EE2D9C36B200F9016B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B8E782F52D5E0E8100DFB141 /* Build configuration list for PBXNativeTarget "edim-test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8E782F62D5E0E8100DFB141 /* Debug */,
+				B8E782F72D5E0E8100DFB141 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B82249D42CEF2F2C0065C598 /* XCLocalSwiftPackageReference "../../AuthWrapperPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../AuthWrapperPackage;
+		};
+		B82249D72CEF301A0065C598 /* XCLocalSwiftPackageReference "../../UIWrapperPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../UIWrapperPackage;
+		};
+		B82249DA2CEF38C80065C598 /* XCLocalSwiftPackageReference "../../NetworkWrapperPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../NetworkWrapperPackage;
+		};
+		B8464F2E2DE7354D009CE76F /* XCLocalSwiftPackageReference "../eudi-lib-ios-wallet-kit-0.10.4" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../eudi-lib-ios-wallet-kit-0.10.4";
+		};
+		B86016F02CF722FD008E815F /* XCLocalSwiftPackageReference "../../QRCodeScannerPackage/QRCodeScannerPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../QRCodeScannerPackage/QRCodeScannerPackage;
+		};
+		B88722D62DE45A1C00C946D5 /* XCLocalSwiftPackageReference "../eudi-lib-ios-siop-openid4vp-swift-0.8.2" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../eudi-lib-ios-siop-openid4vp-swift-0.8.2";
+		};
+		B892587B2CF8A729002A0D65 /* XCLocalSwiftPackageReference "../../DeviceInformationPackage/DeviceInformationPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../DeviceInformationPackage/DeviceInformationPackage;
+		};
+		B8E690E42CFF1666003F0F07 /* XCLocalSwiftPackageReference "../../KeychainWrapperPackage/KeychainWrapperPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../KeychainWrapperPackage/KeychainWrapperPackage;
+		};
+		B8FD8E932D01ED4A0086A7AA /* XCLocalSwiftPackageReference "../../UtilitiesPackage/UtilitiesPackage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../UtilitiesPackage/UtilitiesPackage;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B8225FCA2CEF42E20065C598 /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.3;
+			};
+		};
+		B82A69622D8AFDEB00D498E9 /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.19;
+			};
+		};
+		B849798F2CE7883B00ABCF00 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+		B88A57952D8C233300237D73 /* XCRemoteSwiftPackageReference "SwiftyJSON" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SwiftyJSON/SwiftyJSON";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.2;
+			};
+		};
+		B8DAD9C62D6731E500759BF6 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 20.0.0;
+			};
+		};
+		B8E782D82D5E0E8100DFB141 /* XCRemoteSwiftPackageReference "eudi-lib-ios-wallet-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/eu-digital-identity-wallet/eudi-lib-ios-wallet-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.8.0;
+			};
+		};
+		B8E782DA2D5E0E8100DFB141 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+		B8E782DF2D5E0E8100DFB141 /* XCRemoteSwiftPackageReference "Moya" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Moya/Moya.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 15.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B800CF892DE44B9200FE10D0 /* EudiWalletKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EudiWalletKit;
+		};
+		B82249D52CEF2F2C0065C598 /* AuthWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AuthWrapperPackage;
+		};
+		B82249D82CEF301A0065C598 /* UIWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UIWrapperPackage;
+		};
+		B82249DB2CEF38C80065C598 /* NetworkWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkWrapperPackage;
+		};
+		B8225FCB2CEF43000065C598 /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8225FCA2CEF42E20065C598 /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = Moya;
+		};
+		B82A69632D8AFE1400D498E9 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B82A69622D8AFDEB00D498E9 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+		B82A69652D8AFE1A00D498E9 /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B82A69622D8AFDEB00D498E9 /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+		B8464F2F2DE7354D009CE76F /* EudiWalletKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = EudiWalletKit;
+		};
+		B846AC222DF70DF0009CE76F /* SiopOpenID4VP */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B88722D62DE45A1C00C946D5 /* XCLocalSwiftPackageReference "../eudi-lib-ios-siop-openid4vp-swift-0.8.2" */;
+			productName = SiopOpenID4VP;
+		};
+		B84979902CE7883B00ABCF00 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B849798F2CE7883B00ABCF00 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		B86016F12CF722FD008E815F /* QRCodeScannerPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QRCodeScannerPackage;
+		};
+		B88722D42DE44C5D00C946D5 /* SiopOpenID4VP */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SiopOpenID4VP;
+		};
+		B88A57962D8C233300237D73 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B88A57952D8C233300237D73 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		B88A57982D8C235300237D73 /* SwiftyJSON */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B88A57952D8C233300237D73 /* XCRemoteSwiftPackageReference "SwiftyJSON" */;
+			productName = SwiftyJSON;
+		};
+		B892587C2CF8A729002A0D65 /* DeviceInformationPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DeviceInformationPackage;
+		};
+		B8DA6D962D6F47FF00759BF6 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8DAD9C62D6731E500759BF6 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+		B8DAD9C72D67321800759BF6 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8DAD9C62D6731E500759BF6 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+		B8E690E52CFF1666003F0F07 /* KeychainWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeychainWrapperPackage;
+		};
+		B8E782D72D5E0E8100DFB141 /* EudiWalletKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8E782D82D5E0E8100DFB141 /* XCRemoteSwiftPackageReference "eudi-lib-ios-wallet-kit" */;
+			productName = EudiWalletKit;
+		};
+		B8E782D92D5E0E8100DFB141 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8E782DA2D5E0E8100DFB141 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		B8E782DB2D5E0E8100DFB141 /* AuthWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AuthWrapperPackage;
+		};
+		B8E782DC2D5E0E8100DFB141 /* UIWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UIWrapperPackage;
+		};
+		B8E782DD2D5E0E8100DFB141 /* NetworkWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = NetworkWrapperPackage;
+		};
+		B8E782DE2D5E0E8100DFB141 /* Moya */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8E782DF2D5E0E8100DFB141 /* XCRemoteSwiftPackageReference "Moya" */;
+			productName = Moya;
+		};
+		B8E782E02D5E0E8100DFB141 /* QRCodeScannerPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = QRCodeScannerPackage;
+		};
+		B8E782E12D5E0E8100DFB141 /* DeviceInformationPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DeviceInformationPackage;
+		};
+		B8E782E22D5E0E8100DFB141 /* KeychainWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeychainWrapperPackage;
+		};
+		B8E782E32D5E0E8100DFB141 /* KeychainWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeychainWrapperPackage;
+		};
+		B8E782E42D5E0E8100DFB141 /* UtilitiesPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UtilitiesPackage;
+		};
+		B8E782E52D5E0E8100DFB141 /* UtilitiesPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UtilitiesPackage;
+		};
+		B8FD8E912D01B7B90086A7AA /* KeychainWrapperPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = KeychainWrapperPackage;
+		};
+		B8FD8E942D01ED4A0086A7AA /* UtilitiesPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UtilitiesPackage;
+		};
+		B8FD9D762D01EEED0086A7AA /* UtilitiesPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = UtilitiesPackage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B85B19FB2CD4E33400C57B17 /* Project object */;
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EparakstsWalletBaseUrl</key>
+	<string>https://edim-test.eparaksts.lv/wallet</string>
+	<key>EparakstsAuth</key>
+	<string>https://edim-test.eparaksts.lv/idauth/authorize?client_id=edim.wallet.instance&amp;redirect_uri=nobid.lv%3A%2F%2Fauth-done&amp;acr_values=eparaksts%3Amobileid</string>
+	<key>SessionBaseURL</key>
+	<string>https://edim-test.eparaksts.lv/idauth/api/1.0</string>
+	<key>WalletBaseURL</key>
+	<string>https://edim-test.eparaksts.lv/wallet/1.0</string>
+	<key>PersonBaseURL</key>
+	<string>https://edim-test.eparaksts.lv/api/1.0/person</string>
+</dict>
+</plist>

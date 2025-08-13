@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IssuerURL</key>
+	<string>https://edim-demo-issuer-test.eparaksts.lv</string>
+	<key>ClientID</key>
+	<string>wallet-dev</string>
+	<key>RedirectURI</key>
+	<string>eudi-openid4ci://authorize/</string>
+	<key>AuthRequired</key>
+	<true/>
+</dict>
+</plist>
